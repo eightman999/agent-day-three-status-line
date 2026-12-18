@@ -1,6 +1,6 @@
 import os
 
-LINE = "Day three: the five-minute fix is now a lifestyle, please stop asking it for rent."
+LINE = "Status, day three: still on your five-minute task; it has a mortgage now and answers to Gerald."
 
 
 def main():
